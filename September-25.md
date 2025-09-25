@@ -1,4 +1,5 @@
-# Comenzando el día
+
+# Thursday 25/09
 
 Sinceramente ya llevo casi 2 horas desque llegue a la oficina, en estas horas quería aprovechar un poco mas el tiempo pero lastimosamente no estoy descansando lo suficiente durante las noches entonces a pesar que estoy viniendo en bicicleta no me esta despertando lo **suficiente**.
 

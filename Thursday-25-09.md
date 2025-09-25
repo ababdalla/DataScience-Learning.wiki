@@ -9,7 +9,8 @@ Entonces para hoy:
 
 ---
 Ayer vi una frase que me encanto:
-> Being a good programmer is 3% talent and 97% not being distracted by the internet.
+> Being a good programmer is 3% talent and 97% not being distracted by the internet.  
 
-y pues actualmente ahora soy un *programador* un poco menos que otros posiblemente por el tipo de tareas que tendré asignadas, pero no deja de ser un rol bastante técnico, entonces mi mayor reto es mantener concentrado y crear un calendario que me permita mantenerme de esa forma.
----
+y pues actualmente ahora soy un *programador* un poco menos que otros posiblemente por el tipo de tareas que tendré asignadas, pero no deja de ser un rol bastante técnico, entonces mi mayor reto es mantener concentrado y crear un calendario que me permita mantenerme de esa forma.  
+
+----
